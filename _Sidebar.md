@@ -1,10 +1,8 @@
 <p align="center"><img src="waving.png" width="100" alt="Owlbert"></p>
 
-<h1 align="center">ExplAIner Wiki</h1# # >
+<h1 align="left">ExplAIner Wiki</h1# # >
 
 Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself! 🦉
-
----
 
 - [Home](Home)
 - [Quick Start](Quick-Start)
