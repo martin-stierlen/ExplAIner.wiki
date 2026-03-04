@@ -1,6 +1,6 @@
 # Welcome to ExplAIner 🦉
 
-Uuu whooo, Uuu whoooooo... Ah wait, Owlbert is talking to Owlberta again...🦉🦉 He will be back right away - in the meantime, feel free to browse through the official ExplAIner WIKI 📚 Here you will find everything you need to understand what ExplAIner is about, how it is designed and where to start, should you want to contribute! :)
+*Uuu whooo, Uuu whoooooo... Ah wait, Owlbert is talking to Owlberta again...🦉🦉 He will be back right away - in the meantime, feel free to browse through the official ExplAIner WIKI 📚 Here you will find everything you need to understand what ExplAIner is about, how it is designed and where to start, should you want to contribute! :)*
 
 Owlbert 🦉 put his heart into these pages and worked very hard to create the best WIKI possible! ❤️ So what are we waiting for - let's get started!
 
