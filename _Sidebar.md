@@ -4,7 +4,7 @@
 
 ---
 
-- [🏠 Welcome](Welcome)
+- [🏠 Welcome](Home)
 - [🚀 Quick Start](Quick-Start)
 - [⚙️ Tech Stack](Tech-Stack)
 
