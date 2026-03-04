@@ -5,7 +5,7 @@
 Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself! 🦉
 
 **Welcome**
-- [Home🦉](Home)
+- [Home](Home)
 - [Quick Start](<Quick Start>)
 
 **System Architecture**
