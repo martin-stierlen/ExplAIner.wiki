@@ -1,5 +1,3 @@
-<img src="waving.png" width="130" align="right" alt="Owlbert waving">
-
 # Welcome to the ExplAIner Wiki 🦉
 
 Welcome! This wiki documents everything you need to understand, run, and extend the ExplAIner project.
@@ -53,7 +51,6 @@ ExplAIner is an LLM-powered adaptive learning assistant that conducts personaliz
 | → [API](API) | REST API endpoints (Swagger) |
 | → [Client](Client) | Frontend structure and state management |
 | **Infrastructure** | |
-| → [Infrastructure](Infrastructure) | Docker environments and deployment |
 | → [Environments](Environments) | Local development with Docker |
 | → [CI/CD Pipeline](CICD-Pipeline) | Deployment with Render |
-| [Contributor Guide](Contributor-Guide) | How to extend the project |
+| [How To: Add a new Block Type](How-To-Add-a-new-Block-Type) | Example contribution walkthrough |

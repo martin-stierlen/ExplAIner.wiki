@@ -1,12 +1,14 @@
-<img src="waving.png" width="80" alt="Owlbert">
+<p align="center"><img src="waving.png" width="80" alt="Owlbert"></p>
 
-**ExplAIner Wiki**
+<h3 align="center">ExplAIner Wiki</h3>
+
+🌐 [Live App](https://www.explainer-app.de)
 
 ---
 
-- [🏠 Welcome](Home)
-- [🚀 Quick Start](Quick-Start)
-- [⚙️ Tech Stack](Tech-Stack)
+- [Home🦉](Home)
+- [Quick Start](Quick-Start)
+- [Tech Stack](Tech-Stack)
 
 **System Architecture**
 - [Overview](System-Architecture)
@@ -16,13 +18,8 @@
 - [Client](Client)
 
 **Infrastructure**
-- [Overview](Infrastructure)
 - [Environments](Environments)
 - [CI/CD Pipeline](CICD-Pipeline)
 
-**Reference**
-- [Contributor Guide](Contributor-Guide)
-
----
-
-🌐 [Live App](https://www.explainer-app.de)
+**Contributor Guide**
+- [How To: Add a new Block Type](How-To-Add-a-new-Block-Type)
