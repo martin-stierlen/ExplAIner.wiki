@@ -1,6 +1,6 @@
-# API Reference
+# API
 
-The server exposes a full **Swagger / OpenAPI** UI — the primary reference for all endpoints.
+The server auto-generates a **Swagger / OpenAPI** UI — the primary reference for all endpoints, request/response schemas and data types.
 
 | Environment | Swagger UI | OpenAPI JSON |
 |-------------|-----------|--------------|
@@ -11,7 +11,7 @@ All routes are prefixed with `/api`.
 
 ---
 
-## Endpoint Overview
+## Endpoints
 
 ### Health
 | Method | Path | Description |
@@ -28,8 +28,8 @@ All routes are prefixed with `/api`.
 | Method | Path | Description |
 |--------|------|-------------|
 | `POST` | `/api/sessions` | Create a new session |
-| `GET` | `/api/sessions/:sessionId` | Get full session with all blocks (for client rehydration) |
-| `DELETE` | `/api/sessions/:sessionId` | Delete session (cascades to blocks) |
+| `GET` | `/api/sessions/:sessionId` | Get full session with all blocks (client rehydration) |
+| `DELETE` | `/api/sessions/:sessionId` | Delete session (cascades to all blocks) |
 | `PATCH` | `/api/sessions/:sessionId/current-block-index` | Update current block index + mark block as viewed |
 | `POST` | `/api/sessions/:sessionId/continue` | Decide next action: `navigate \| next-sequence \| summary \| prompt-user` |
 | `PUT` | `/api/sessions/:sessionId/feedback` | Submit 1–5 star rating |
@@ -40,22 +40,19 @@ All routes are prefixed with `/api`.
 | `POST` | `/api/sessions/:sessionId/blocks/sequence` | Generate next block sequence (1 Inform + 3 Practice) |
 | `POST` | `/api/sessions/:sessionId/blocks/summary` | Generate summary block |
 | `GET` | `/api/sessions/:sessionId/blocks/:orderIndex` | Get a single block by order index |
-| `POST` | `/api/sessions/:sessionId/blocks/:orderIndex/messages` | Send follow-up question → get Owlbert AI response |
+| `POST` | `/api/sessions/:sessionId/blocks/:orderIndex/messages` | Send follow-up question → get AI response |
 | `PUT` | `/api/sessions/:sessionId/blocks/:orderIndex/student-answer` | Submit practice block answer |
 
 ---
 
-## Client API Integration
+## Client Integration
 
-The client uses **RTK Query** for all API calls. The API types are auto-generated from the OpenAPI spec:
+All API calls on the client are made through **RTK Query** (defined in `client/src/store/api/`).
 
+Client types are auto-generated from the OpenAPI spec — run this when the server schema changes:
 ```bash
-# Regenerate types (server must be running)
+# server must be running on :3001
 cd client && npm run generate:api-types
 ```
 
-This updates `client/src/types/generated/api.types.ts`. See [Client Architecture](Client-Architecture) for details.
-
----
-
-→ For the database models behind these endpoints, see [PostgreSQL Database](PostgreSQLDatabase).
+→ See [Client](Client) for how RTK Query is wired up, or [Server](Server) for how endpoints are implemented.

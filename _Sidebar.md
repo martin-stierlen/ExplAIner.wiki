@@ -4,14 +4,24 @@
 
 ---
 
-- [🏠 Home](Home)
-- [⚙️ Tech Stack](TechStack)
-- [🚀 Getting Started](GettingStarted)
-- [📡 API Reference](API-Reference)
-- [🖥️ Client Architecture](Client-Architecture)
-- [🔧 Server Architecture](Server-Architecture)
-- [🗄️ PostgreSQL Database](PostgreSQLDatabase)
-- [🔄 CI/CD](CICD)
+- [🏠 Welcome](Welcome)
+- [🚀 Quick Start](Quick-Start)
+- [⚙️ Tech Stack](Tech-Stack)
+
+**System Architecture**
+- [Overview](System-Architecture)
+- [Database](Database)
+- [Server](Server)
+- [API](API)
+- [Client](Client)
+
+**Infrastructure**
+- [Overview](Infrastructure)
+- [Environments](Environments)
+- [CI/CD Pipeline](CICD-Pipeline)
+
+**Reference**
+- [Contributor Guide](Contributor-Guide)
 
 ---
 
