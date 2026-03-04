@@ -4,7 +4,6 @@
 
 Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself! 🦉
 
-
 ***
 
 **Welcome**
@@ -25,3 +24,5 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 
 **Contributor Guide**
 - [How To: Add a new Block Type](How-To-Add-a-new-Block-Type)
+
+***
