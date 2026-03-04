@@ -1,6 +1,6 @@
-# Welcome to the ExplAIner Wiki 🦉
+# Welcome to ExplAIner 🦉
 
-Welcome! This wiki documents everything you need to understand, run, and extend the ExplAIner project.
+Welcome! This is the official ExplAIner WIKI - here you will find everything you need to understand what ExplAIner is about, how it is designed and where to start, if you want to contribute! 
 
 🌐 **Live app**: [explainer-app.de](https://www.explainer-app.de)
 
