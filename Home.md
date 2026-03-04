@@ -2,24 +2,24 @@
 
 Uuu whooo, Uuu whoooooo... Ah wait, Owlbert is talking to Owlberta again...🦉🦉 He will be back right away - in the meantime, feel free to browse through the official ExplAIner WIKI 📚 Here you will find everything you need to understand what ExplAIner is about, how it is designed and where to start, should you want to contribute! :)
 
-Owlbert 🦉 put his heart into these pages and worked very hard to create the best WIKI possible! ❤️ So what are you waiting for - let's get started! 
+Owlbert 🦉 put his heart into these pages and worked very hard to create the best WIKI possible! ❤️ So what are we waiting for - let's get started!
 
-If you want to 
-🌐 **Live app**: [explainer-app.de](https://www.explainer-app.de)
+The best way to get started is to check out the App yourself - simply click [here](https://www.explainer-app.de/) and have fun!
+ 
 
 ---
 
-## Problem
+## The Problem
 
 Traditional digital learning tools offer static content — the same explanation, the same exercises, for every student regardless of what they already know or where they struggle. There is no targeted feedback loop, no adaptation to individual performance, and no pedagogically grounded progression. Students either coast through material they already know or get stuck without meaningful guidance.
 
 ---
 
-## Solution
+## The Solution
 
 ExplAIner is an LLM-powered adaptive learning assistant that conducts personalized learning sessions grounded in established pedagogical frameworks. It generates content dynamically, adapts the learning path based on student performance, and guides the student from prior knowledge activation through structured inform-practice cycles to a final assessment.
 
-### Session Flow
+### How ExplAIner Works (Session Flow)
 
 1. **Setup** — Student enters a topic + optional prior knowledge keywords. ExplAIner generates 3 learning goals at different Bloom's Taxonomy levels. Student picks one or writes a custom goal.
 2. **Block Sequences** — Each cycle consists of:
