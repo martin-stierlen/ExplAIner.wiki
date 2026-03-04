@@ -18,7 +18,7 @@ Traditional digital learning tools offer static content — the same explanation
 
 ExplAIner is an LLM-powered adaptive learning assistant that conducts personalized learning sessions grounded in established pedagogical frameworks. It generates content dynamically, adapts the learning path based on student performance, and guides the student from prior knowledge activation through structured inform-practice cycles to a final assessment.
 
-### How ExplAIner Works (Session Flow)
+### Session Flow
 
 1. **Setup** — Student enters a topic + optional prior knowledge keywords. ExplAIner generates 3 learning goals at different Bloom's Taxonomy levels. Student picks one or writes a custom goal.
 2. **Block Sequences** — Each cycle consists of:
@@ -37,22 +37,3 @@ ExplAIner is an LLM-powered adaptive learning assistant that conducts personaliz
 | **Bloom's Taxonomy** | Structures learning goals from basic recall (`Remember`) to higher-order thinking (`Create`) |
 | **AVIVA Model** | 5-stage didactical model: Arrive → Prior Knowledge → **Inform** → **Practice** → Assess |
 | **SOLO Taxonomy** | Orders practice questions from isolated facts (`Unistructural`) to integrated knowledge (`ExtendedAbstract`) |
-
----
-
-## Wiki Pages
-
-| Page | Description |
-|------|-------------|
-| [Quick Start](Quick-Start) | Installation and configuration |
-| [Tech Stack](Tech-Stack) | Frameworks, libraries and tools |
-| **System Architecture** | |
-| → [System Architecture](System-Architecture) | Subsystem decomposition overview |
-| → [Database](Database) | PostgreSQL schema and models |
-| → [Server](Server) | Backend modules, services, LLM integration |
-| → [API](API) | REST API endpoints (Swagger) |
-| → [Client](Client) | Frontend structure and state management |
-| **Infrastructure** | |
-| → [Environments](Environments) | Local development with Docker |
-| → [CI/CD Pipeline](CICD-Pipeline) | Deployment with Render |
-| [How To: Add a new Block Type](How-To-Add-a-new-Block-Type) | Example contribution walkthrough |
