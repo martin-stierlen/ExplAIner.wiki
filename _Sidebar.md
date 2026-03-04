@@ -8,6 +8,9 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 - [Home](Home)
 - [Quick Start](<Quick Start>)
 
+**Tech Stack**
+- [Tech Stack](<1.1 - Overview>)
+
 **System Architecture**
 - [Overview](<1.1 - Overview>)
 - [Database](<1.2 - Database>)
