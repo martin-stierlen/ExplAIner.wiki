@@ -35,7 +35,7 @@ Radix UI for accessible component primitives. Tailwind CSS for utility-first sty
 Persistent state management across the application.
 
 **RTK Query**
-Handles client-side API — data fetching and caching. Included in Redux Toolkit. See [Client](<1.5 - Client>) for details.
+Handles client-side API — data fetching and caching. Included in Redux Toolkit. See [Client](<System Architecture/6 - Client>) for details.
 
 ---
 
@@ -48,7 +48,7 @@ Version control.
 Containerisation for local dev and production environments.
 
 **Render**
-Deployment platform. See [CI/CD Pipeline](<2.2 - CICD-Pipeline>).
+Deployment platform. See [CI/CD Pipeline](<Contributor Guide/4 - How-To-Deploy-to-Render>).
 
 ---
 
@@ -56,7 +56,7 @@ Deployment platform. See [CI/CD Pipeline](<2.2 - CICD-Pipeline>).
 
 **OpenAPI / Swagger UI**
 API specification and interactive documentation. Auto-generated from server Zod schemas via `@nestjs/swagger`.
-See [API](<1.4 - API>) for links.
+See [API](<System Architecture/5 - API>) for links.
 
 ---
 

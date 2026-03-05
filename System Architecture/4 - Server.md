@@ -113,4 +113,4 @@ client/src/types/domain/*.ts  (re-exported as domain types)
 
 ---
 
-→ For all available endpoints, see [API](<1.4 - API>). For the database schema, see [Database](<1.2 - Database>).
+→ For all available endpoints, see [API](<System Architecture/5 - API>). For the database schema, see [Database](<System Architecture/3 - Database>).
