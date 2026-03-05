@@ -15,10 +15,10 @@
 | | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
 | **Purpose** | Local development | Mirror production locally |
-| **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
 | **Client port** | 3000 | 4000 |
 | **Server port** | 3001 | 4001 |
 | **DB port** | 5432 | 5433 |
+| **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
 
 ---
 
