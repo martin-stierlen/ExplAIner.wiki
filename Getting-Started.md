@@ -19,7 +19,6 @@
 | **Client port** | 3000 | 4000 |
 | **Server port** | 3001 | 4001 |
 | **DB port** | 5432 | 5433 |
-| **Network** | `explainer-network-dev` | `explainer-network-prd` |
 
 ---
 
