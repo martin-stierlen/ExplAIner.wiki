@@ -1,6 +1,6 @@
-# Quick Start
-
 > For extending the project, see the [Contributor Guide](<3.1 - How-To-Add-a-new-Block-Type>).
+
+# Quick Start
 
 ## Installation
 
