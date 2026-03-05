@@ -62,30 +62,30 @@ docker compose version
    ```
 
 **Summary**
-| | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
+| | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
 | **Purpose** | Local development | Mirror production locally |
-| **Hot-reload** | ✅ Source code mounted as volumes | ❌ Self-contained images |
+| **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
 | **Client port** | 3000 | 4000 |
 | **Server port** | 3001 | 4001 |
 | **DB port** | 5432 | 5433 |
 | **Network** | `explainer-network-dev` | `explainer-network-prd` |
+| **Hot-reload** | ✅ Source code mounted as volumes | ❌ Self-contained images |
+
 
 
 ## Configuration
 
-
-
-
+All environment variables are configured via the two files at the project root — `.env.dev` for the dev environment and `.env.prd` for the prd environment — both sharing the same structure:
 
 **Server**
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `DATABASE_URL` | Prisma connection string | `postgresql://user:pw@db:5432/explainer` |
-| `NODE_ENV` | Environment | `development` |
-| `PORT` | Server port | `3001` |
-| `CLIENT_URL` | Allowed CORS origin | `http://localhost:3000` |
+| `SERVER_PORT` | Server port | `3001` |
+| `DB_USER` | Postgres username | `your-db-username` |
+| `DB_PASSWORD` | Postgres password | `your-db-password` |
+| `DB_NAME` | Database name | `your-db-name` |
 | `ANTHROPIC_API_KEY` | **Secret** — Anthropic API key | `sk-ant-...` |
 | `ANTHROPIC_MODEL` | Claude model identifier | `claude-sonnet-4-5-20250929` |
 
@@ -93,13 +93,6 @@ docker compose version
 
 | Variable | Description | Example |
 |----------|-------------|---------|
+| `CLIENT_PORT` | Client port | `3000` |
+| `CLIENT_URL` | Client origin (used for CORS) | `http://localhost:3000` |
 | `NEXT_PUBLIC_API_URL` | Backend base URL (baked into Next.js build) | `http://localhost:3001` |
-| `NODE_ENV` | Environment | `development` |
-
-**Database**
-
-| Variable | Description |
-|----------|-------------|
-| `DB_USER` | Postgres username |
-| `DB_PASSWORD` | Postgres password |
-| `DB_NAME` | Database name |
