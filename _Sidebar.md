@@ -18,10 +18,9 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 - [API](<2.4 - API>)
 - [Client](<2.5 - Client>)
 
-**Infrastructure**
-- [Environments](<3.1 - Environments>)
-- [CI/CD Pipeline](<3.2 - CICD Pipeline>)
-
 **Contributor Guide**
-- [How To: Add a new Block Type](<4.1 - How-To-Add-a-new-Block-Type>)
-- [How To: Work with Types and Schemas](<4.2 - How-To-Work-with-Types-and-Schemas>)
+- [Overview](<3 - Overview>)
+- [How To: Add a new Block Type](<3.1 - How-To-Add-a-new-Block-Type>)
+- [How To: Work with Types and Schemas](<3.2 - How-To-Work-with-Types-and-Schemas>)
+- [How To: Work with Redux and RTK Query](<3.3 - How-To-Work-with-Redux-and-RTK-Query>)
+- [How To: Deploy to Render (#CICD)](<3.4 - How-To-Deploy-to-Render>)
