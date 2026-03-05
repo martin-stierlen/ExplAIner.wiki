@@ -4,17 +4,31 @@
 
 **On this page** - everything you need to get ExplAIner running locally:
 
-- [Installation](#installation) - install Docker, clone the repo, and start the app
+- [Overview](#overview) - a simple overview
+- [Installation](#installation) - guide how to install Docker, clone the repo, and start the app
 - [Configuration](#configuration) - all environment variables explained
+
+---
+
+## Overview
+
+| | local `dev` | local `prd` |
+|-|--------------------------|--------------------------|
+| **Purpose** | Local development | Mirror production locally |
+| **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
+| **Client port** | 3000 | 4000 |
+| **Server port** | 3001 | 4001 |
+| **DB port** | 5432 | 5433 |
+| **Network** | `explainer-network-dev` | `explainer-network-prd` |
 
 ---
 
 ## Installation
 
 Since Docker is amazing, ExplAIner runs entirely in Docker.
-Owlbert 🦉 created two local Docker environments - one "dev" environment with hot-reload for local development, and one "prd" environment to verify locally everything works before deploying to production.
-Everything is set-up, you will only need to start one docker-compose file to start either the "dev" or "prd" environment - piece of 🎂!
-Here is a quick step by step guide: 
+Owlbert 🦉 created two local Docker environments - one `dev` environment with hot-reload for local development, and one `prd` environment to verify locally everything works before deploying to production.
+Everything is set-up, you will only need to start one docker-compose file to start either the `dev` or `prd` environment - piece of 🎂!
+Here is a simple step by step guide: 
 
 **Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and verify installation:
 ```bash
@@ -61,17 +75,7 @@ docker compose version
    (same for prd)
    ```
 
-**Summary**
-| | local `dev` | local `prd` |
-|-|--------------------------|--------------------------|
-| **Purpose** | Local development | Mirror production locally |
-| **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
-| **Client port** | 3000 | 4000 |
-| **Server port** | 3001 | 4001 |
-| **DB port** | 5432 | 5433 |
-| **Network** | `explainer-network-dev` | `explainer-network-prd` |
-| **Hot-reload** | ✅ Source code mounted as volumes | ❌ Self-contained images |
-
+---
 
 
 ## Configuration
@@ -96,3 +100,5 @@ All environment variables are configured via the two files at the project root �
 | `CLIENT_PORT` | Client port | `3000` |
 | `CLIENT_URL` | Client origin (used for CORS) | `http://localhost:3000` |
 | `NEXT_PUBLIC_API_URL` | Backend base URL (baked into Next.js build) | `http://localhost:3001` |
+
+---
