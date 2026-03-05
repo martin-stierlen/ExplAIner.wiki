@@ -5,3 +5,5 @@ _Uuu whooo, Uuu whoooooo... Ah wait, Owlbert is talking to Owlberta again...🦉
 So what are we waiting for - let's [get started](<Getting Started>)!
 
 **Or even better: Owlbert always says, the best way to get started is to check out the App yourself first** - simply click [here](https://www.explainer-app.de/) and have fun!
+
+<p align="center"><img src="images/banner.png" width="100" alt="Owlbert"></p>

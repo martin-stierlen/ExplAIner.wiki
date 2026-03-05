@@ -1,4 +1,4 @@
-<p align="center"><img src="waving.png" width="100" alt="Owlbert"></p>
+<p align="center"><img src="images/waving.png" width="100" alt="Owlbert"></p>
 
 <h1 align="left">ExplAIner Wiki</h1>
 
