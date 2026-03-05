@@ -13,8 +13,7 @@
 
 Since Docker is amazing, ExplAIner runs entirely in Docker (also for local development, you will only need to start one docker-compose file Owlbert created for you 🦉) - piece of 🎂 - here is a quick step by step guide:
 
-**Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
-Verify installation:
+**Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and verify installation:
 ```bash
 docker version
 docker compose version
