@@ -24,3 +24,4 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 
 **Contributor Guide**
 - [How To: Add a new Block Type](<4.1 - How-To-Add-a-new-Block-Type>)
+- [How To: Work with Types and Schemas](<4.2 - How-To-Work-with-Types-and-Schemas>)
