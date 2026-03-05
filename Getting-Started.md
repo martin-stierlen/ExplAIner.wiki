@@ -2,10 +2,10 @@
 
 ---
 
-**On this page** - everything you need to get ExplAIner running locally:
+**What you will find on this page:**
 
 - [Overview](#overview) - everything at a glance
-- [Installation](#installation) - guide how to install Docker, clone the repo, and start the app
+- [Installation](#installation) - everything you need to get ExplAIner running locally
 - [Configuration](#configuration) - all environment variables explained
 
 ---
