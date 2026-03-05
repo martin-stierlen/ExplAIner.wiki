@@ -29,10 +29,11 @@ docker compose version
    ```bash
    cd ExplAIner/
    ```
-3. Configure environment variables
+3. Configure env files
    - Create file `.env.dev` in root folder
+   - Copy&Paste content of `.env.dev.example` into `.env.dev` and add all required variables
    - Create file `.env.prd` in root folder
-   - Copy&Paste content of the two example env files `.env.dev.example` and `.env.prd.example` in the respectice just created env files and add all required variables
+   - Copy&Paste content of `.env.prd.example` into `.env.prd` and add all required variables
 4. Start/Stop the dev environment for local development:
    ```bash
    docker compose -f docker-compose.dev.yml --env-file .env.dev up --build
@@ -43,7 +44,6 @@ docker compose version
    docker compose -f docker-compose.prd.yml --env-file .env.prd up --build
    docker compose -f docker-compose.prd.yml down
    ```
-
  5. (Optional, but recommended!) Setup Aliases
    Add the following to your `~/.zshrc` file to avoid typing the full command every time:
    ```bash
