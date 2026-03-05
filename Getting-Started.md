@@ -11,7 +11,10 @@
 
 ## Installation
 
-Since Docker is amazing, ExplAIner runs entirely in Docker (also for local development, you will only need to start one docker-compose file Owlbert created for you 🦉) - piece of 🎂 - here is a quick step by step guide:
+Since Docker is amazing, ExplAIner runs entirely in Docker.
+Owlbert 🦉 created two local Docker environments - one "dev" environment with hot-reload for local development, and one "prd" environment to verify locally everything works before deploying to production.
+Everything is set-up, you will only need to start one docker-compose file to start either the "dev" or "prd" environment - piece of 🎂!
+Here is a quick step by step guide: 
 
 **Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and verify installation:
 ```bash
@@ -44,7 +47,7 @@ docker compose version
    docker compose -f docker-compose.prd.yml --env-file .env.prd up --build
    docker compose -f docker-compose.prd.yml down
    ```
- 5. (Optional, but recommended!) Setup Aliases
+5. (Optional, but recommended!) Setup Aliases
    Add the following to your `~/.zshrc` file to avoid typing the full command every time:
    ```bash
    alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
@@ -59,25 +62,20 @@ docker compose version
    ```
 
 **Summary**
-| | Command | Client | Server | DB |
-|-|---------|--------|--------|-----|
-| **Dev** (hot-reload) | `dc-dev up --build` | :3000 | :3001 | :5432 |
-| **Prd** (production images) | `dc-prd up --build` | :4000 | :4001 | :5433 |
-
-
-
-## Configuration
-
-ExplAIner has two local Docker environments — a development environment with hot-reload and a production environment that mirrors the Render deployment.
-
 | | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
 |-|--------------------------|--------------------------|
 | **Purpose** | Local development | Mirror production locally |
 | **Hot-reload** | ✅ Source code mounted as volumes | ❌ Self-contained images |
 | **Client port** | 3000 | 4000 |
 | **Server port** | 3001 | 4001 |
-| **DB port** | 5432 | 5433 *(avoids dev conflict)* |
+| **DB port** | 5432 | 5433 |
 | **Network** | `explainer-network-dev` | `explainer-network-prd` |
+
+
+## Configuration
+
+
+
 
 
 **Server**
