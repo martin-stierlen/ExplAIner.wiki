@@ -4,5 +4,5 @@ _Uuu whooo, Uuu whoooooo... Ah wait, Owlbert is talking to Owlberta again...🦉
 
 **The best way to get started is to check out the App yourself** - simply click [here](https://www.explainer-app.de/) and have fun!
 
-Not sure where to start? Check out the [Overview](<1.1 - Overview>), browse the [Tech Stack](<1.1 - Overview>#tech-stack), learn about the [Environments](<2.1 - Environments>), or dive straight into the [Contributor Guide](<Quick Start>). Happy exploring! 🦉
+Not sure where to start? Check out the [Overview](<1.1 - Overview>), browse the [Tech Stack](<1.1 - Tech Stack>), learn about the [Environments](<3.1 - Environments>), or dive straight into the [Contributor Guide](<4.1 - How-To-Add-a-new-Block-Type>). Happy exploring! 🦉
 
