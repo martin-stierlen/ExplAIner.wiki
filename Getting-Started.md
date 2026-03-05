@@ -2,7 +2,7 @@
 
 ---
 
-**What you will find on this page:**
+**What you will find on this page** 🦉
 
 - [Overview](#overview) - everything at a glance
 - [Installation](#installation) - everything you need to get ExplAIner running locally
