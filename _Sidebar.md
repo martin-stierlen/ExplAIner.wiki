@@ -9,16 +9,16 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 - [Getting Started](<Getting Started>)
 
 **System Architecture**
-- [Tech Stack](<System Architecture/1 - Tech Stack>)
-- [Subsystem Decomposition](<System Architecture/2 - Subsystem Decomposition>)
-- [Database](<System Architecture/3 - Database>)
-- [Server](<System Architecture/4 - Server>)
-- [API](<System Architecture/5 - API>)
-- [Client](<System Architecture/6 - Client>)
+- [Tech Stack](<1 - System Architecture/1.1 - Tech Stack>)
+- [Subsystem Decomposition](<1 - System Architecture/1.2 - Subsystem Decomposition>)
+- [Database](<1 - System Architecture/1.3 - Database>)
+- [Server](<1 - System Architecture/1.4 - Server>)
+- [API](<1 - System Architecture/1.5 - API>)
+- [Client](<1 - System Architecture/1.6 - Client>)
 
 **Contributor Guide**
-- [Overview](<Contributor Guide/0 - Overview>)
-- [How To: Add a new Block Type](<Contributor Guide/1 - How-To-Add-a-new-Block-Type>)
-- [How To: Work with Types and Schemas](<Contributor Guide/2 - How-To-Work-with-Types-and-Schemas>)
-- [How To: Work with Redux and RTK Query](<Contributor Guide/3 - How-To-Work-with-Redux-and-RTK-Query>)
-- [How To: Deploy to Render (#CICD)](<Contributor Guide/4 - How-To-Deploy-to-Render>)
+- [Overview](<2 - Contributor Guide/2.0 - Overview>)
+- [How To: Add a new Block Type](<2 - Contributor Guide/2.1 - How-To-Add-a-new-Block-Type>)
+- [How To: Work with Types and Schemas](<2 - Contributor Guide/2.2 - How-To-Work-with-Types-and-Schemas>)
+- [How To: Work with Redux and RTK Query](<2 - Contributor Guide/2.3 - How-To-Work-with-Redux-and-RTK-Query>)
+- [How To: Deploy to Render (#CICD)](<2 - Contributor Guide/2.4 - How-To-Deploy-to-Render>)
