@@ -6,21 +6,21 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 
 **Welcome**
 - [Home](Home)
-- [Getting Started](<Quick Start>)
+- [Getting Started](<Getting Started>)
 
 **Tech Stack**
-- [Tech Stack](<1.1 - Overview>)
+- [Tech Stack](<1.1 - Tech Stack>)
 
 **System Architecture**
-- [Overview](<1.1 - Overview>)
-- [Database](<1.2 - Database>)
-- [Server](<1.3 - Server>)
-- [API](<1.4 - API>)
-- [Client](<1.5 - Client>)
+- [Subsystem Decomposition](<2.1 - Subsystem Decomposition>)
+- [Database](<2.2 - Database>)
+- [Server](<2.3 - Server>)
+- [API](<2.4 - API>)
+- [Client](<2.5 - Client>)
 
 **Infrastructure**
-- [Environments](<2.1 - Environments>)
-- [CI/CD Pipeline](<2.2 - CICD-Pipeline>)
+- [Environments](<3.1 - Environments>)
+- [CI/CD Pipeline](<3.2 - CICD Pipeline>)
 
 **Contributor Guide**
-- [How To: Add a new Block Type](<3.1 - How-To-Add-a-new-Block-Type>)
+- [How To: Add a new Block Type](<4.1 - How-To-Add-a-new-Block-Type>)
