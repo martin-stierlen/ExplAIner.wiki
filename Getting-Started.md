@@ -84,7 +84,11 @@ docker compose version
 
 ## Configuration
 
-All environment variables are configured via the two files at the project root — `.env.dev` for the dev environment and `.env.prd` for the prd environment — both sharing the same structure:
+All environment variables are configured via two env files at the project root:
+* `.env.dev` for the dev environment and 
+* `.env.prd` for the prd environment
+
+Both files share the same structure:
 
 **Server**
 
