@@ -61,7 +61,7 @@ docker compose version
    docker compose -f docker-compose.prd.yml --env-file .env.prd up --build
    docker compose -f docker-compose.prd.yml down
    ```
-5. (Optional, but recommended!) Setup Aliases
+5. **(Optional, but recommended!)** Setup Aliases
    Add the following to your `~/.zshrc` file to avoid typing the full command every time:
    ```bash
    alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
