@@ -2,16 +2,16 @@
 
 ---
 
-**On this page** — everything you need to get ExplAIner running locally:
+**On this page** - everything you need to get ExplAIner running locally:
 
-- [Installation](#installation) — install Docker, clone the repo, and start the app
-- [Configuration](#configuration) — all environment variables explained
+- [Installation](#installation) - install Docker, clone the repo, and start the app
+- [Configuration](#configuration) - all environment variables explained
 
 ---
 
 ## Installation
 
-Since Docker is amazing, ExplAIner runs entirely in Docker (also for local development, you will only need to start one docker-compose file Owlbert created for you 🦉) — piece of 🎂 - here is a quick step by step guide:
+Since Docker is amazing, ExplAIner runs entirely in Docker (also for local development, you will only need to start one docker-compose file Owlbert created for you 🦉) - piece of 🎂 - here is a quick step by step guide:
 
 **Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (includes Docker Compose). Verify:
 ```bash
