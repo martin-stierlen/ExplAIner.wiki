@@ -4,7 +4,7 @@
 
 **On this page** — everything you need to get ExplAIner running locally:
 
-- [Installation](#installation) — clone the repo, configure Docker, and start the app
+- [Installation](#installation) — install Docker, clone the repo, and start the app
 - [Configuration](#configuration) — all environment variables explained
 
 ---
@@ -46,10 +46,10 @@ alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
 alias dc-prd="docker compose -f docker-compose.prd.yml --env-file .env.prd"
 ```
 
-Then simply use:
+Now you can simply use:
 ```bash
+dc-dev up --build   # start dev with fresh build
 dc-dev up           # start dev
-dc-dev up --build   # start dev (fresh build)
 dc-dev down         # stop dev
 (same for prd)
 ```
