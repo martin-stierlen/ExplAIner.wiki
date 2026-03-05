@@ -41,16 +41,19 @@ docker compose version
 1. Clone the repo:
    ```bash
    git clone https://github.com/martin-stierlen/ExplAIner.git
+
    ```
 2. Navigate into the project:
    ```bash
    cd ExplAIner/
    ```
+
 3. Configure env files
    - Create file `.env.dev` in root folder
-   - Copy&Paste content of `.env.dev.example` into `.env.dev` and add all required variables
    - Create file `.env.prd` in root folder
-   - Copy&Paste content of `.env.prd.example` into `.env.prd` and add all required variables
+   - Copy&Paste the content of `.env.dev.example` into `.env.dev` and add all required variables
+   - Copy&Paste the content of `.env.prd.example` into `.env.prd` and add all required variables
+
 4. Start/Stop the dev environment for local development:
    ```bash
    docker compose -f docker-compose.dev.yml --env-file .env.dev up --build
@@ -61,7 +64,9 @@ docker compose version
    docker compose -f docker-compose.prd.yml --env-file .env.prd up --build
    docker compose -f docker-compose.prd.yml down
    ```
+
 5. **(Optional, but recommended!)** Setup Aliases
+
    Add the following to your `~/.zshrc` file to avoid typing the full command every time:
    ```bash
    alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
