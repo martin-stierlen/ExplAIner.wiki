@@ -13,33 +13,39 @@
 
 Since Docker is amazing, ExplAIner runs entirely in Docker (also for local development, you will only need to start one docker-compose file Owlbert created for you 🦉) - piece of 🎂 - here is a quick step by step guide:
 
-**Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (includes Docker Compose). Verify:
+**Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+Verify installation:
 ```bash
 docker version
 docker compose version
 ```
 
-**1. Clone the repo**
-```bash
-git clone https://github.com/martin-stierlen/ExplAIner.git
-cd ExplAIner/
-```
+**Steps:**
 
-**2. Create your `.env` file** at the project root (see [Configuration](#configuration) below).
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/martin-stierlen/ExplAIner.git
+   ```
+2. Navigate into the project:
+   ```bash
+   cd ExplAIner/
+   ```
+3. Configure environment variables
+   - Create file `.env.dev` in root folder
+   - Create file `.env.prd` in root folder
+   - Copy&Paste content of the two example env files `.env.dev.example` and `.env.prd.example` in the respectice just created env files and add all required variables
+4. Start/Stop the dev environment for local development:
+   ```bash
+   docker compose -f docker-compose.dev.yml --env-file .env.dev up --build
+   docker compose -f docker-compose.dev.yml down
+   ```
+   Start/Stop the prd environment for verify everything works before deploying: 
+   ```bash
+   docker compose -f docker-compose.prd.yml --env-file .env.prd up --build
+   docker compose -f docker-compose.prd.yml down
+   ```
 
-**3. Start**
-
-There are two local environments:
-
-| | Command | Client | Server | DB |
-|-|---------|--------|--------|-----|
-| **Dev** (hot-reload) | `docker compose -f docker-compose.dev.yml --env-file .env.dev up --build` | :3000 | :3001 | :5432 |
-| **Prd** (production images) | `docker compose -f docker-compose.prd.yml --env-file .env.prd up --build` | :4000 | :4001 | :5433 |
-
-**Stop:** `docker compose -f docker-compose.dev.yml down`
-
-**4. (Optional, but recommended!!) Setup Aliases**
-
+**5. (Optional, but recommended!!) Setup Aliases**
 Add the following to your `~/.zshrc` file to avoid typing the full command every time:
 ```bash
 alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
@@ -53,6 +59,17 @@ dc-dev up           # start dev
 dc-dev down         # stop dev
 (same for prd)
 ```
+
+Summary:
+
+| | Command | Client | Server | DB |
+|-|---------|--------|--------|-----|
+| **Dev** (hot-reload) | `dc-dev up --build` | :3000 | :3001 | :5432 |
+| **Prd** (production images) | `dc-prd up --build` | :4000 | :4001 | :5433 |
+
+Client available at http://localhost:3000, server at http://localhost:3001, Swagger at http://localhost:3001/api/docs.
+
+
 
 ## Configuration
 
@@ -88,11 +105,7 @@ dc-dev down         # stop dev
 
 
 
-
-
-
-
-# Environments
+## Environments
 
 ExplAIner has two local Docker environments — a development environment with hot-reload and a production environment that mirrors the Render deployment.
 
@@ -106,37 +119,3 @@ ExplAIner has two local Docker environments — a development environment with h
 | **Server port** | 3001 | 4001 |
 | **DB port** | 5432 | 5433 *(avoids dev conflict)* |
 | **Network** | `explainer-network-dev` | `explainer-network-prd` |
-
----
-
-## Workflow: Run Locally with Docker
-
-**Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
-Verify installation:
-```bash
-docker version
-docker compose version
-```
-
-**Steps:**
-
-1. Clone the repo:
-   ```bash
-   git clone <your-repo-url>
-   ```
-2. Navigate into the project:
-   ```bash
-   cd ExplAIner/
-   ```
-3. Create `.env.dev` at the root level and add all required variables (see [Quick Start → Configuration](<Quick Start#configuration>)).
-4. Start the dev environment:
-   ```bash
-   docker compose -f docker-compose.dev.yml --env-file .env.dev up --build
-   ```
-
-Client available at http://localhost:3000, server at http://localhost:3001, Swagger at http://localhost:3001/api/docs.
-
-**Stop:** `docker compose -f docker-compose.dev.yml down`
-
----
-
