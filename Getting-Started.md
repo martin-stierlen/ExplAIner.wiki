@@ -45,33 +45,43 @@ docker compose version
    docker compose -f docker-compose.prd.yml down
    ```
 
-**5. (Optional, but recommended!!) Setup Aliases**
-Add the following to your `~/.zshrc` file to avoid typing the full command every time:
-```bash
-alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
-alias dc-prd="docker compose -f docker-compose.prd.yml --env-file .env.prd"
-```
+ 5. (Optional, but recommended!) Setup Aliases
+   Add the following to your `~/.zshrc` file to avoid typing the full command every time:
+   ```bash
+   alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
+   alias dc-prd="docker compose -f docker-compose.prd.yml --env-file .env.prd"
+   ```
 
-Now you can simply use:
-```bash
-dc-dev up --build   # start dev with fresh build
-dc-dev up           # start dev
-dc-dev down         # stop dev
-(same for prd)
-```
+   Now you can simply use:
+   ```bash
+   dc-dev up --build   # start dev with fresh build
+   dc-dev up           # start dev
+   dc-dev down         # stop dev
+   (same for prd)
+   ```
 
-Summary:
+**Summary**
 
 | | Command | Client | Server | DB |
 |-|---------|--------|--------|-----|
 | **Dev** (hot-reload) | `dc-dev up --build` | :3000 | :3001 | :5432 |
 | **Prd** (production images) | `dc-prd up --build` | :4000 | :4001 | :5433 |
 
-Client available at http://localhost:3000, server at http://localhost:3001, Swagger at http://localhost:3001/api/docs.
-
 
 
 ## Configuration
+
+ExplAIner has two local Docker environments — a development environment with hot-reload and a production environment that mirrors the Render deployment.
+
+| | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
+|-|--------------------------|--------------------------|
+| **Purpose** | Local development | Mirror production locally |
+| **Hot-reload** | ✅ Source code mounted as volumes | ❌ Self-contained images |
+| **Client port** | 3000 | 4000 |
+| **Server port** | 3001 | 4001 |
+| **DB port** | 5432 | 5433 *(avoids dev conflict)* |
+| **Network** | `explainer-network-dev` | `explainer-network-prd` |
+
 
 **Server**
 
@@ -98,24 +108,3 @@ Client available at http://localhost:3000, server at http://localhost:3001, Swag
 | `DB_USER` | Postgres username |
 | `DB_PASSWORD` | Postgres password |
 | `DB_NAME` | Database name |
-
-
-
-
-
-
-
-## Environments
-
-ExplAIner has two local Docker environments — a development environment with hot-reload and a production environment that mirrors the Render deployment.
-
-## Docker Compose Overview
-
-| | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
-|-|--------------------------|--------------------------|
-| **Purpose** | Local development | Mirror production locally |
-| **Hot-reload** | ✅ Source code mounted as volumes | ❌ Self-contained images |
-| **Client port** | 3000 | 4000 |
-| **Server port** | 3001 | 4001 |
-| **DB port** | 5432 | 5433 *(avoids dev conflict)* |
-| **Network** | `explainer-network-dev` | `explainer-network-prd` |
