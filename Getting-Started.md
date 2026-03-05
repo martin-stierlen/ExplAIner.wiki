@@ -12,7 +12,7 @@
 
 ## Overview
 
-| Env | local `dev` | local `prd` |
+| | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
 | **Purpose** | Local development | Mirror production locally |
 | **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
