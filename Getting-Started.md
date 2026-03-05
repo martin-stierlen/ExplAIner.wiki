@@ -11,7 +11,7 @@
 
 ## Installation
 
-ExplAIner runs entirely in Docker — no local Node.js or Postgres setup required.
+Since Docker is amazing, ExplAIner runs entirely in Docker (also for local development, you will only need to start one docker-compose file Owlbert created for you 🦉) — piece of 🎂 - here is a quick step by step guide:
 
 **Prerequisites:** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (includes Docker Compose). Verify:
 ```bash
@@ -38,19 +38,20 @@ There are two local environments:
 
 **Stop:** `docker compose -f docker-compose.dev.yml down`
 
-### Setup Aliases (Recommended)
+**4. (Optional, but recommended!!) Setup Aliases**
 
-Add to `~/.zshrc` to avoid typing the full command every time:
+Add the following to your `~/.zshrc` file to avoid typing the full command every time:
 ```bash
 alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
 alias dc-prd="docker compose -f docker-compose.prd.yml --env-file .env.prd"
 ```
 
-Then use:
+Then simply use:
 ```bash
-dc-dev up --build   # start dev
+dc-dev up           # start dev
+dc-dev up --build   # start dev (fresh build)
 dc-dev down         # stop dev
-dc-prd logs -f      # stream prd logs
+(same for prd)
 ```
 
 ## Configuration
@@ -80,5 +81,3 @@ dc-prd logs -f      # stream prd logs
 | `DB_USER` | Postgres username |
 | `DB_PASSWORD` | Postgres password |
 | `DB_NAME` | Database name |
-
-> `DATABASE_URL` must match `DB_USER`, `DB_PASSWORD`, and `DB_NAME`.
