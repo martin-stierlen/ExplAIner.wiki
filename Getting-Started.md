@@ -50,7 +50,6 @@ docker compose version
    alias dc-dev="docker compose -f docker-compose.dev.yml --env-file .env.dev"
    alias dc-prd="docker compose -f docker-compose.prd.yml --env-file .env.prd"
    ```
-
    Now you can simply use:
    ```bash
    dc-dev up --build   # start dev with fresh build
@@ -60,7 +59,6 @@ docker compose version
    ```
 
 **Summary**
-
 | | Command | Client | Server | DB |
 |-|---------|--------|--------|-----|
 | **Dev** (hot-reload) | `dc-dev up --build` | :3000 | :3001 | :5432 |
