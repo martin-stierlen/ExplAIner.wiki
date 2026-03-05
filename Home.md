@@ -6,4 +6,4 @@ So what are we waiting for - let's [get started](<Getting Started>)!
 
 **Actually, Owlbert always says, the best way to get started is to [check out the Live App yourself](https://www.explainer-app.de/) first**!
 
-<p align="center"><img src="images/bannder.png" alt="Owlbert"></p>
+<p align="center"><img src="images/banner.png" alt="Owlbert"></p>
