@@ -4,7 +4,7 @@
 
 **On this page** - everything you need to get ExplAIner running locally:
 
-- [Overview](#overview) - a simple overview
+- [Overview](#overview) - everything at a glance
 - [Installation](#installation) - guide how to install Docker, clone the repo, and start the app
 - [Configuration](#configuration) - all environment variables explained
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-| | local `dev` | local `prd` |
+| Env | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
 | **Purpose** | Local development | Mirror production locally |
 | **Script** | `docker-compose.dev.yml` | `docker-compose.prd.yml` |
