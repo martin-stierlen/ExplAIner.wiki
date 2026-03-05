@@ -1,6 +1,13 @@
 > For extending the project, see the [Contributor Guide](<4.1 - How-To-Add-a-new-Block-Type>).
 
-# Quick Start
+---
+
+**On this page** — everything you need to get ExplAIner running locally:
+
+- [Installation](#installation) — clone the repo, configure Docker, and start the app
+- [Configuration](#configuration) — all environment variables explained
+
+---
 
 ## Installation
 
@@ -46,11 +53,9 @@ dc-dev down         # stop dev
 dc-prd logs -f      # stream prd logs
 ```
 
----
-
 ## Configuration
 
-### Server
+**Server**
 
 | Variable | Description | Example |
 |----------|-------------|---------|
@@ -61,14 +66,14 @@ dc-prd logs -f      # stream prd logs
 | `ANTHROPIC_API_KEY` | **Secret** — Anthropic API key | `sk-ant-...` |
 | `ANTHROPIC_MODEL` | Claude model identifier | `claude-sonnet-4-5-20250929` |
 
-### Client
+**Client**
 
 | Variable | Description | Example |
 |----------|-------------|---------|
 | `NEXT_PUBLIC_API_URL` | Backend base URL (baked into Next.js build) | `http://localhost:3001` |
 | `NODE_ENV` | Environment | `development` |
 
-### Docker Postgres
+**Database**
 
 | Variable | Description |
 |----------|-------------|
@@ -77,6 +82,3 @@ dc-prd logs -f      # stream prd logs
 | `DB_NAME` | Database name |
 
 > `DATABASE_URL` must match `DB_USER`, `DB_PASSWORD`, and `DB_NAME`.
-
----
-
