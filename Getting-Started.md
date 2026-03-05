@@ -76,11 +76,9 @@ docker compose version
    dc-dev up --build   # start dev with fresh build
    dc-dev up           # start dev
    dc-dev down         # stop dev
-   (same for prd)
    ```
 
 ---
-
 
 ## Configuration
 
