@@ -5,3 +5,6 @@ _Uuu whooo, Uuu whoooooo... Ah wait, Owlbert is talking to Owlberta again...🦉
 _Owlbert 🦉 put his heart into these pages and worked very hard to create the best WIKI possible! ❤️ So what are we waiting for - let's get started!_
 
 _**The best way to get started is to check out the App yourself** - simply click [here](https://www.explainer-app.de/) and have fun!_
+
+_Not sure where to start? Check out the [Overview](<1.1 - Overview>), browse the [Tech Stack](<1.1 - Overview>#tech-stack), learn about the [Environments](<2.1 - Environments>), or dive straight into the [Contributor Guide](<Quick Start>). Happy exploring! 🦉_
+
