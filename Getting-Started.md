@@ -1,4 +1,4 @@
-> For extending the project, see the [Contributor Guide](<2 - Contributor Guide/2.0 - Overview>).
+> For extending the project, see the [Contributor Guide](<2.0 - Overview>).
 
 ---
 
