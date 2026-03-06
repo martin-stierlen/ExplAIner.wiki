@@ -96,7 +96,7 @@ Both files share the same structure:
 | `DB_USER` | Postgres username | `your-db-username` |
 | `DB_PASSWORD` | Postgres password | `your-db-password` |
 | `DB_NAME` | Database name | `your-db-name` |
-| `ANTHROPIC_API_KEY` | **Secret** — Anthropic API key | `sk-ant-...` |
+| `ANTHROPIC_API_KEY` | **Secret** - Anthropic API key | `sk-ant-...` |
 | `ANTHROPIC_MODEL` | Claude model identifier | `claude-sonnet-4-5-20250929` |
 
 **Client**

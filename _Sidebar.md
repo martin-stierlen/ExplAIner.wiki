@@ -20,6 +20,6 @@ Simply click [here](https://www.explainer-app.de) to checkout ExplAIner yourself
 **Contributor Guide**
 - [Overview](<2.0 - Overview>)
 - [How To: Add a new Block Type](<2.1 - How-To-Add-a-new-Block-Type>)
-- [How To: Define/Change a Zod Schema](<2.2 - How-To-Define-or-Change-a-Zod-Schema>)
+- [How To: Define / Change a Zod Schema](<2.2 - How-To-Define-or-Change-a-Zod-Schema>)
 - [How To: Work with Redux and RTK Query](<2.3 - How-To-Work-with-Redux-Toolkit-and-RTK-Query>)
 - [How To: Deploy to Render (#CICD)](<2.4 - How-To-Deploy-to-Render>)
