@@ -1,5 +1,3 @@
-> For extending the project, see the [Contributor Guide](<2.0 - Overview>).
-
 ---
 
 **What you will find on this page** 🦉
@@ -9,6 +7,8 @@
 - [Configuration](#configuration) - all environment variables explained
 
 ---
+
+> For extending the project, see the [Contributor Guide](<2.0 - Overview>).
 
 ## Overview
 
