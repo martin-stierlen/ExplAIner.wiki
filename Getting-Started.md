@@ -12,6 +12,8 @@
 
 ## Overview
 
+For an overview of the technologies used, see the [Tech Stack](1.1---Tech-Stack) page.
+
 | | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
 | **Purpose** | Local development | Mirror production locally |
@@ -34,6 +36,9 @@ Here is a simple step by step guide:
 docker version
 docker compose version
 ```
+Make sure your machine has enough resources available for the Docker containers - the expected CPU and memory usage is shown below.
+
+![CPU and memory usage](_images/CPU_and_memory_usage.png)
 
 **Steps:**
 
@@ -52,6 +57,8 @@ docker compose version
    - Create file `.env.prd` in root folder
    - Copy&Paste the content of `.env.dev.example` into `.env.dev` and add all required variables
    - Copy&Paste the content of `.env.prd.example` into `.env.prd` and add all required variables
+   
+   > **Note:** ExplAIner currently uses [Anthropic](https://www.anthropic.com/) as the only LLM provider. You will need an Anthropic API key - see the [Anthropic documentation](https://docs.anthropic.com/en/api/getting-started) on how to get one.
 
 4. Start/Stop the dev environment for local development:
    ```bash
