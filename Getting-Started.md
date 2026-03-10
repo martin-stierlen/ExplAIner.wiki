@@ -10,9 +10,10 @@
 
 ## Overview
 
+> For an overview of the technologies used, see the [Tech Stack](1.1---Tech-Stack).
+
 > For extending the project, see the [Contributor Guide](<2.0 - Overview>).
 
-> For an overview of the technologies used, see the [Tech Stack](1.1---Tech-Stack).
 
 | | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
