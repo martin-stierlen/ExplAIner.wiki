@@ -57,7 +57,8 @@ Running both local environments (`dev` & `prd`) in parallel requires about 1 GB 
    - Copy&Paste the content of `.env.dev.example` into `.env.dev` and add all required variables
    - Copy&Paste the content of `.env.prd.example` into `.env.prd` and add all required variables
    
-   > **Note:** ExplAIner currently uses [Anthropic](https://www.anthropic.com/) as the only LLM provider. You will need an Anthropic API key - see the [Anthropic documentation](https://docs.anthropic.com/en/api/getting-started) on how to get one.
+
+   > **Note:** ExplAIner uses Anthropic as its LLM provider, so you will need your own Anthropic API key. Getting one is quick and straightforward - simply follow the steps in the [Anthropic documentation](https://docs.anthropic.com/en/api/getting-started). 
 
 4. Start/Stop the dev environment for local development:
    ```bash
