@@ -12,7 +12,7 @@
 
 ## Overview
 
-For an overview of the technologies used, see the [Tech Stack](1.1---Tech-Stack) page.
+> For an overview of the technologies used, see the [Tech Stack](1.1---Tech-Stack).
 
 | | local `dev` | local `prd` |
 |-|--------------------------|--------------------------|
@@ -36,9 +36,7 @@ Here is a simple step by step guide:
 docker version
 docker compose version
 ```
-Make sure your machine has enough resources available for the Docker containers - the expected CPU and memory usage is shown below.
-
-![CPU and memory usage](_images/CPU_and_memory_usage.png)
+Running both local environments (`dev` & `prd`) in parallel requires about 1 GB of RAM.
 
 **Steps:**
 
